@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VISION MOB - Mobilie kuzhine dhe mobilie të punuara sipas porosisë në Viti.">
+  <title>VISION MOB | Mobilie sipas porosisë</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="VISION MOB home"><span class="logo-mark">V</span> VISION<span class="logo-dot"> MOB.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Hap menynë" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#home" data-i18n="navHome">Ballina</a>
+      <a href="#about" data-i18n="navAbout">Rreth nesh</a>
+      <a href="#services" data-i18n="navServices">Shërbimet</a>
+      <a href="#projects" data-i18n="navProjects">Projektet</a>
+      <a href="#contact" data-i18n="navContact">Kontakti</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-switch" id="langSwitch" aria-label="Change language">EN</button>
+      <a class="header-cta" href="#contact" data-i18n="getQuote">Kërko ofertë <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light" data-i18n="heroEyebrow">PUNIM I KUJDESSHËM. DIZAJN I PËRJETSHËM.</p>
+        <h1 data-i18n="heroTitle">Mobilie që i japin<br><em>formë shtëpisë.</em></h1>
+        <p class="hero-copy" data-i18n="heroText">Kuzhina dhe mobilie të punuara sipas porosisë, të menduara për hapësirën dhe stilin tuaj.</p>
+        <div class="hero-buttons">
+          <a class="button button-light" href="#projects" data-i18n="exploreProjects">Shiko projektet <span>↗</span></a>
+          <a class="text-link light-link" href="#about" data-i18n="discoverStory">Zbulo historinë tonë</a>
+        </div>
+      </div>
+      <div class="hero-note"><span class="note-line"></span><span data-i18n="heroNote">Dizajnuar me qëllim. Punuar me pasion.</span></div>
+      <div class="hero-index">01 <span>/</span> 04</div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="intro-label"><span class="section-number">01</span><span data-i18n="introLabel">KUSH JEMI NE</span></div>
+      <div class="intro-main">
+        <p class="eyebrow" data-i18n="introEyebrow">MË SHUMË SE MOBILIE</p>
+        <h2 data-i18n="introTitle">Mobilie të krijuara për <em>jetën tënde.</em></h2>
+        <div class="intro-bottom">
+          <p data-i18n="introText">Në VISION MOB, çdo projekt nis me kërkesat tuaja. Punojmë mobilie sipas porosisë, duke synuar që dizajni dhe funksionaliteti të përshtaten me hapësirën tuaj.</p>
+          <a class="text-link" href="#contact" data-i18n="talkToUs">Bisedo me ne <span>↗</span></a>
+        </div>
+      </div>
+      <div class="intro-photo"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85" alt="Interior modern me mobilie druri"></div>
+    </section>
+
+    <section class="services section-wrap" id="services">
+      <div class="section-heading">
+        <div><span class="section-number">02</span><p class="eyebrow" data-i18n="servicesEyebrow">ÇFARË BËJMË</p></div>
+        <h2 data-i18n="servicesTitle">Mjeshtëri në çdo <em>detaj.</em></h2>
+        <p data-i18n="servicesText">Zgjidhje të menduara për shtëpi dhe ambiente biznesi.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-image"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85" alt="Dhomë ndenjeje me mobilie të personalizuara"></div>
+          <div class="service-meta"><span>01</span><span>↗</span></div>
+          <h3 data-i18n="service1">Mobilie të personalizuara</h3>
+          <p data-i18n="service1Text">Mobilie të realizuara sipas përmasave, stilit dhe kërkesave tuaja.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-image"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="Kuzhinë moderne me elemente druri"></div>
+          <div class="service-meta"><span>02</span><span>↗</span></div>
+          <h3 data-i18n="service2">Kuzhina dhe enterier</h3>
+          <p data-i18n="service2Text">Kuzhina të personalizuara për hapësira praktike dhe moderne.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-image"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85" alt="Detaje të punimit të drurit në enterier"></div>
+          <div class="service-meta"><span>03</span><span>↗</span></div>
+          <h3 data-i18n="service3">Punime druri</h3>
+          <p data-i18n="service3Text">Zgjidhje mobilimi për ambiente të ndryshme të shtëpisë.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="projects-top section-wrap">
+        <div><span class="section-number">03</span><p class="eyebrow" data-i18n="projectsEyebrow">PUNËT TONA</p></div>
+        <div class="projects-heading"><h2 data-i18n="projectsTitle">Ide të kthyera<br><em>në realitet.</em></h2><p data-i18n="projectsText">Çdo projekt fillon me një ide. Ja disa hapësira që kemi imagjinuar.</p></div>
+      </div>
+      <div class="project-grid">
+        <article class="project project-large"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85" alt="Kuzhinë moderne"><div class="project-caption"><div><span data-i18n="projectCategory1">KUZHINË • DIZAJN MODERN</span><h3 data-i18n="project1">Ngrohtësi natyrale</h3></div><span class="project-arrow">↗</span></div></article>
+        <article class="project"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85" alt="Enterier me dru"><div class="project-caption"><div><span data-i18n="projectCategory2">ENTERIER • MINIMAL</span><h3 data-i18n="project2">Thjeshtësi elegante</h3></div><span class="project-arrow">↗</span></div></article>
+        <article class="project"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85" alt="Mobilie moderne"><div class="project-caption"><div><span data-i18n="projectCategory3">MOBILIE • PERSONALIZIM</span><h3 data-i18n="project3">Harmoni në hapësirë</h3></div><span class="project-arrow">↗</span></div></article>
+      </div>
+      <p class="gallery-note" data-i18n="galleryNote">Fotografitë janë vetëm ilustrime. Për versionin final vendosni fotografitë reale të punimeve të VISION MOB.</p>
+    </section>
+
+    <section class="quote-band">
+      <p class="eyebrow light" data-i18n="quoteEyebrow">GATI PËR HAPËSIRËN TËNDE TË RE?</p>
+      <h2 data-i18n="quoteTitle">Le ta krijojmë diçka<br><em>të veçantë.</em></h2>
+      <a class="button button-light" href="#contact" data-i18n="startProject">Nis projektin tënd <span>↗</span></a>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div class="contact-intro"><span class="section-number">04</span><p class="eyebrow" data-i18n="contactEyebrow">NA KONTAKTO</p><h2 data-i18n="contactTitle">Ideja jote fillon<br><em>këtu.</em></h2><p data-i18n="contactText">Na trego çfarë ke në mendje. Do të na pëlqente të dëgjonim për projektin tënd.</p></div>
+      <div class="business-contact">
+        <a href="tel:+38345302914"><span>TELEFON</span>+383 45 302 914 ↗</a>
+        <a href="https://www.facebook.com/p/Vision-Mob-100083557262785/" target="_blank" rel="noopener"><span>FACEBOOK</span>Vision Mob ↗</a>
+        <p><span>LOKACIONI</span>Viti, Kosovë</p>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <label><span data-i18n="nameLabel">Emri</span><input type="text" id="name" required placeholder="Emri juaj"></label>
+        <label><span data-i18n="phoneLabel">Numri i telefonit</span><input type="tel" id="phone" placeholder="+383 4X XXX XXX"></label>
+        <label><span data-i18n="messageLabel">Na trego për projektin</span><textarea id="message" rows="4" required placeholder="Mesazhi juaj..."></textarea></label>
+        <button class="button button-dark" type="submit"><span data-i18n="sendMessage">Dërgo mesazhin</span> <span>↗</span></button>
+        <p class="form-note" data-i18n="formNote">Pas dërgimit hapet WhatsApp-i me mesazhin tuaj të gatshëm.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo footer-logo" href="#home"><span class="logo-mark">V</span> VISION<span class="logo-dot"> MOB.</span></a>
+    <p data-i18n="footerText">Punuar me kujdes. Krijuar për të zgjatur.</p>
+    <div class="footer-right"><a href="#home" data-i18n="backTop">Kthehu lart ↑</a><span>© <span id="year"></span> VISION MOB</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
